@@ -5,7 +5,7 @@ int main()
  {
 int units;
 float bill;
-const float meter_charge = 50.0;
+float meter_charge = 50.0;
 printf("Enter total units consumed: ");
 scanf("%d", &units);
 if (units <= 100)
